@@ -1,0 +1,428 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Lato:wght@300;400;700&display=swap');
+
+*, *::before, *::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --hitam: #1a1a1a;
+  --putih: #f9f6f1;
+  --coklat: #8b6f47;
+  --coklat-muda: #c4a882;
+  --abu: #6b6b6b;
+  --abu-muda: #e8e2d9;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Lato', sans-serif;
+  background-color: var(--putih);
+  color: var(--hitam);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+header {
+  background-color: var(--hitam);
+  padding: 18px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+}
+
+.logo {
+  font-family: 'Playfair Display', serif;
+  color: var(--putih);
+  font-size: 1.4rem;
+  letter-spacing: 1px;
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--coklat-muda);
+}
+
+nav {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+nav a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 0.88rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 7px 14px;
+  border-radius: 2px;
+  transition: color 0.25s, background 0.25s;
+}
+
+nav a:hover {
+  color: var(--putih);
+  background-color: var(--coklat);
+}
+
+nav a.aktif {
+  color: var(--putih);
+  border-bottom: 2px solid var(--coklat-muda);
+}
+
+main {
+  min-height: calc(100vh - 140px);
+}
+
+footer {
+  background-color: var(--hitam);
+  color: #888;
+  text-align: center;
+  padding: 22px 40px;
+  font-size: 0.82rem;
+  letter-spacing: 0.5px;
+}
+
+footer span {
+  color: var(--coklat-muda);
+}
+
+.hero {
+  position: relative;
+  height: 92vh;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  background-color: #111;
+}
+
+.hero-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 0;
+  left: 0;
+  opacity: 0.55;
+  filter: grayscale(20%);
+}
+
+.hero-overlay {
+  position: relative;
+  z-index: 2;
+  padding: 60px;
+  max-width: 700px;
+}
+
+.hero-overlay h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.6rem;
+  color: #fff;
+  line-height: 1.15;
+  margin-bottom: 18px;
+}
+
+.hero-overlay p {
+  color: #ddd;
+  font-size: 1.1rem;
+  font-weight: 300;
+  margin-bottom: 28px;
+  max-width: 500px;
+}
+
+.kutipan {
+  background: rgba(139, 111, 71, 0.25);
+  border-left: 3px solid var(--coklat-muda);
+  padding: 14px 20px;
+  color: var(--coklat-muda);
+  font-style: italic;
+  font-size: 1rem;
+  max-width: 480px;
+}
+
+.section {
+  padding: 70px 60px;
+}
+
+.section-judul {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+
+.garis {
+  width: 48px;
+  height: 3px;
+  background: var(--coklat);
+  margin-bottom: 36px;
+}
+
+.sambutan p {
+  color: #444;
+  margin-bottom: 16px;
+}
+
+.profil-wrap {
+  display: flex;
+  gap: 60px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.profil-foto-area {
+  flex: 0 0 260px;
+  text-align: center;
+}
+
+.profil-foto {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid var(--coklat-muda);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+.profil-nama {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.3rem;
+  margin-top: 16px;
+}
+
+.profil-kelas {
+  color: var(--abu);
+  font-size: 0.9rem;
+  margin-top: 4px;
+}
+
+.profil-info {
+  flex: 1;
+}
+
+.tabel-biodata {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+.tabel-biodata tr {
+  border-bottom: 1px solid var(--abu-muda);
+}
+
+.tabel-biodata td {
+  padding: 12px 8px;
+  vertical-align: top;
+}
+
+.tabel-biodata td:first-child {
+  color: var(--abu);
+  width: 38%;
+  font-weight: 700;
+}
+
+.galeri-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.galeri-item {
+  overflow: hidden;
+  border-radius: 4px;
+  background: #111;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.1);
+}
+
+.galeri-item img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.galeri-item:hover img {
+  transform: scale(1.04);
+  opacity: 0.8;
+}
+
+.galeri-caption {
+  background: var(--hitam);
+  color: #ccc;
+  padding: 12px 16px;
+  font-size: 0.85rem;
+}
+
+.galeri-caption strong {
+  display: block;
+  color: var(--putih);
+  font-size: 0.95rem;
+  margin-bottom: 2px;
+}
+
+.artikel-wrap {
+  max-width: 760px;
+}
+
+.artikel-img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 4px;
+  margin-bottom: 36px;
+  filter: grayscale(15%);
+}
+
+.artikel-wrap h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.8rem;
+  margin-bottom: 6px;
+  line-height: 1.3;
+}
+
+.artikel-meta {
+  color: var(--abu);
+  font-size: 0.85rem;
+  margin-bottom: 28px;
+}
+
+.artikel-wrap h3 {
+  font-size: 1.1rem;
+  color: var(--coklat);
+  margin: 28px 0 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.artikel-wrap p {
+  margin-bottom: 18px;
+  color: #333;
+}
+
+.kontak-wrap {
+  display: flex;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.kontak-info {
+  flex: 1;
+  min-width: 260px;
+}
+
+.kontak-item {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  margin-bottom: 28px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid var(--abu-muda);
+}
+
+.kontak-icon {
+  width: 42px;
+  height: 42px;
+  background: var(--coklat);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.kontak-detail label {
+  display: block;
+  font-size: 0.78rem;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--abu);
+  margin-bottom: 4px;
+}
+
+.kontak-detail span,
+.kontak-detail a {
+  color: var(--hitam);
+  font-size: 0.97rem;
+  text-decoration: none;
+}
+
+.kontak-detail a:hover {
+  color: var(--coklat);
+}
+
+.sosmed-wrap {
+  margin-top: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sosmed-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 18px;
+  border: 1px solid var(--abu-muda);
+  border-radius: 3px;
+  color: var(--hitam);
+  text-decoration: none;
+  font-size: 0.88rem;
+  transition: border-color 0.2s, background 0.2s;
+  max-width: 220px;
+}
+
+.sosmed-link:hover {
+  border-color: var(--coklat);
+  background: var(--abu-muda);
+  color: var(--coklat);
+}
+
+.kontak-foto-area {
+  flex: 0 0 300px;
+}
+
+.kontak-foto-area img {
+  width: 100%;
+  border-radius: 4px;
+  filter: grayscale(20%);
+}
+
+.page-header {
+  background-color: var(--hitam);
+  padding: 56px 60px;
+  color: #fff;
+}
+
+.page-header h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.6rem;
+  margin-bottom: 6px;
+}
+
+.page-header p {
+  color: #999;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+@media (max-width: 768px) {
+  header { padding: 14px 20px; }
+  nav a { padding: 6px 8px; font-size: 0.78rem; }
+  .hero-overlay { padding: 30px; }
+  .hero-overlay h1 { font-size: 2.2rem; }
+  .section { padding: 50px 24px; }
+  .page-header { padding: 40px 24px; }
+  .profil-wrap, .kontak-wrap { flex-direction: column; }
+  .galeri-grid { grid-template-columns: 1fr; }
+}
